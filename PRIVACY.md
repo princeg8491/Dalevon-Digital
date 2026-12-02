@@ -1,76 +1,42 @@
-# Privacy Policy for Orbit
+Our core philosophy is simple: We respect your privacy. Unlike conventional social media platforms, we believe that your activity, communications, and personal data belong solely to you.
 
-**Effective Date:** December 1, 2026
+1. Zero Data Collection
+We do not collect, harvest, log, or store any personal data. Specifically:
 
-**Orbit** ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application **Orbit**.
+Account & Profile Data: We do not collect personal identifiers such as your real name, physical address, phone number, or government IDs.
 
-Please read this Privacy Policy carefully. If you do not agree with the terms of this Privacy Policy, please do not access the application.
+Activity & Engagement: We do not track the posts you view, profiles you visit, search queries you enter, or interactions within the app.
 
----
+Direct Messages & Content: Your private communications and shared media are not scanned, analyzed, or retained on central servers for advertising or behavioral profiling.
 
-## 1. Information We Collect
+Device & Technical Information: We do not track unique hardware identifiers, IP addresses, advertising IDs, or telemetry.
 
-We may collect information about you in a variety of ways. The information we may collect via the Application depends on the content and materials you use, and includes:
+Location Data: We do not request, track, or record your GPS or precise location.
 
-### A. Personal Data
-Demographic and personally identifiable information (such as your name and email address) that you voluntarily give to us when registering with the Application or participating in various activities related to the Application.
+2. No Data Sharing or Sale
+Because we do not collect your information, we cannot and do not sell, rent, monetize, or trade your data with third parties under any circumstances.
 
-### B. Derivative Data / System Log Information
-Information our servers automatically collect when you access or use the Application, such as your native actions that are integral to the Application, as well as other interactions with the Application and server logs.
+No Third-Party Brokers: We do not partner with data brokers or marketing agencies.
 
-### C. Device Data
-Device information, such as your mobile device ID, model, manufacturer, operating system version, system performance data, and network provider.
+No Targeted Advertising: We do not share information with ad networks or behavioral targeting systems.
 
----
+No Cross-App Tracking: We do not follow your activity across other apps or websites.
 
-## 2. Use of Your Information
+3. On-Device Storage and Privacy
+Any settings, draft messages, cached media, or app preferences are stored locally on your device whenever possible.
 
-Having accurate information about you permits us to provide you with a smooth, efficient, and customized experience. Specifically, we may use information collected about you via the Application to:
+You maintain total control over your local device data and can clear it at any time by clearing the application cache/data or uninstalling the app.
 
-- Create and manage your account.
-- Deliver targeted support and respond to your requests.
-- Monitor and analyze usage and trends to improve your experience with the Application.
-- Increase the efficiency and operation of the Application.
-- Prevent fraudulent transactions, monitor against theft, and protect against criminal activity.
+4. Third-Party Integrations & Services
+If the app offers integrations with third-party providers (such as external GIF keyboards, media pickers, or system APIs), your interactions with those features are governed directly by the terms and privacy practices of those respective third-party providers. We do not transmit identifiers to those services.
 
----
+5. Children's Privacy
+We do not knowingly collect or solicit personal information from anyone under the age of 13. Because our platform does not collect personal data from any user, no child data is ever stored, analyzed, or processed.
 
-## 3. Disclosure of Your Information
+6. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time to reflect operational or legal updates. Any modifications will be posted directly within the application with an updated "Last Updated" date.
 
-We do not sell, trade, or rent your personal data to third parties. We may share information we have collected about you in certain situations, including:
+7. Contact Us
+If you have any questions, feedback, or concerns regarding this Privacy Policy, please contact us at:
 
-- **By Law or to Protect Rights:** If we believe the release of information about you is necessary to respond to legal process, to investigate or remedy potential violations of our policies, or to protect the rights, property, and safety of others.
-- **Third-Party Service Providers:** We may share your information with third parties that perform services for us or on our behalf, such as cloud storage, data analysis, email delivery, hosting services, and customer service.
-
----
-
-## 4. Data Security
-
-We use administrative, technical, and physical security measures to help protect your personal information. While we have taken reasonable steps to secure the personal information you provide to us, please be aware that despite our efforts, no security measures are perfect or impenetrable, and no method of data transmission can be guaranteed against any interception or other type of misuse.
-
----
-
-## 5. Data Retention & Deletion
-
-We retain your personal data only for as long as is necessary for the purposes set out in this Privacy Policy. You may request deletion of your account and associated personal data at any time by contacting us at **Dalevondigital@gmail.com**.
-
----
-
-## 6. Children's Privacy
-
-We do not knowingly solicit information from or market to children under the age of 13. If you become aware of any data we have collected from children under age 13, please contact us using the contact information provided below.
-
----
-
-## 7. Changes to This Privacy Policy
-
-We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Effective Date" at the top of this Privacy Policy. You are advised to review this Privacy Policy periodically for any changes.
-
----
-
-## 8. Contact Us
-
-If you have questions or comments about this Privacy Policy, or wish to exercise your data rights, please contact us at:
-
-**Orbit Support**  
-**Email:** Dalevondigital@gmail.com
+Support Email: Dalevondigital@gmail.com
